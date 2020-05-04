@@ -9,7 +9,7 @@
 * `$ cd {projectsDirPath}/homepage & serve`
 * go to localhost and enjoy :)
 
-## Why is it useful?
+## No zochem!?
 Omg, you can clone it and edit some code in `index.html`, put your info inside. Then you can host it on [github pages](https://pages.github.com/), and share it to get billions and billions of invitations for a job!!! 
 
 ***
